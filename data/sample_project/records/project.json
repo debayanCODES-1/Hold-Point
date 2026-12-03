@@ -1,0 +1,1427 @@
+{
+  "spots": [
+    {
+      "id": "east-wing",
+      "name": "Northbank Hospital East Wing",
+      "level": "site",
+      "parent_id": null,
+      "anchor_code": "HP1|spot:east-wing|3C8EB033"
+    },
+    {
+      "id": "gate-a",
+      "name": "Gate A",
+      "level": "ground",
+      "parent_id": "east-wing",
+      "anchor_code": "HP1|spot:gate-a|39224908"
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse",
+      "level": "ground",
+      "parent_id": "east-wing",
+      "anchor_code": "HP1|spot:warehouse|D1A5FF23"
+    },
+    {
+      "id": "l3",
+      "name": "Level 3",
+      "level": "L3",
+      "parent_id": "east-wing",
+      "anchor_code": "HP1|spot:l3|0A54AA9B"
+    },
+    {
+      "id": "l4",
+      "name": "Level 4",
+      "level": "L4",
+      "parent_id": "east-wing",
+      "anchor_code": "HP1|spot:l4|94303F38"
+    },
+    {
+      "id": "l3-plant",
+      "name": "L3 Plant Room",
+      "level": "L3",
+      "parent_id": "l3",
+      "anchor_code": "HP1|spot:l3-plant|631F31B0"
+    },
+    {
+      "id": "l4-plant",
+      "name": "L4 Plant Room",
+      "level": "L4",
+      "parent_id": "l4",
+      "anchor_code": "HP1|spot:l4-plant|A6B80F3E"
+    },
+    {
+      "id": "l3-corridor",
+      "name": "L3 Corridor",
+      "level": "L3",
+      "parent_id": "l3",
+      "anchor_code": "HP1|spot:l3-corridor|23078003"
+    },
+    {
+      "id": "warehouse-c01",
+      "name": "Warehouse Bay C-01",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c01|99AE759C"
+    },
+    {
+      "id": "warehouse-c02",
+      "name": "Warehouse Bay C-02",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c02|00A72426"
+    },
+    {
+      "id": "warehouse-c03",
+      "name": "Warehouse Bay C-03",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c03|77A014B0"
+    },
+    {
+      "id": "warehouse-c04",
+      "name": "Warehouse Bay C-04",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c04|E9C48113"
+    },
+    {
+      "id": "warehouse-c05",
+      "name": "Warehouse Bay C-05",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c05|9EC3B185"
+    },
+    {
+      "id": "warehouse-c06",
+      "name": "Warehouse Bay C-06",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c06|07CAE03F"
+    },
+    {
+      "id": "warehouse-c07",
+      "name": "Warehouse Bay C-07",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c07|70CDD0A9"
+    },
+    {
+      "id": "warehouse-c08",
+      "name": "Warehouse Bay C-08",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c08|E072CD38"
+    },
+    {
+      "id": "warehouse-c09",
+      "name": "Warehouse Bay C-09",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c09|9775FDAE"
+    },
+    {
+      "id": "warehouse-c10",
+      "name": "Warehouse Bay C-10",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c10|F7B2744B"
+    },
+    {
+      "id": "warehouse-c11",
+      "name": "Warehouse Bay C-11",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c11|80B544DD"
+    },
+    {
+      "id": "warehouse-c12",
+      "name": "Warehouse Bay C-12",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c12|19BC1567"
+    },
+    {
+      "id": "warehouse-c13",
+      "name": "Warehouse Bay C-13",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c13|6EBB25F1"
+    },
+    {
+      "id": "warehouse-c14",
+      "name": "Warehouse Bay C-14",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c14|F0DFB052"
+    },
+    {
+      "id": "warehouse-c15",
+      "name": "Warehouse Bay C-15",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c15|87D880C4"
+    },
+    {
+      "id": "warehouse-c16",
+      "name": "Warehouse Bay C-16",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c16|1ED1D17E"
+    },
+    {
+      "id": "warehouse-c17",
+      "name": "Warehouse Bay C-17",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c17|69D6E1E8"
+    },
+    {
+      "id": "warehouse-c18",
+      "name": "Warehouse Bay C-18",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c18|F969FC79"
+    },
+    {
+      "id": "warehouse-c19",
+      "name": "Warehouse Bay C-19",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c19|8E6ECCEF"
+    },
+    {
+      "id": "warehouse-c20",
+      "name": "Warehouse Bay C-20",
+      "level": "ground",
+      "parent_id": "warehouse",
+      "anchor_code": "HP1|spot:warehouse-c20|DC9F2788"
+    }
+  ],
+  "equipment_tags": [
+    {
+      "tag": "CH-03",
+      "model": "YK-450-A",
+      "serial_expected": "NB-CH03-6217",
+      "drawing_sheet": "M-301",
+      "grid": "B2",
+      "spot_id": "l3-plant"
+    },
+    {
+      "tag": "CH-04",
+      "model": "YK-450-AX",
+      "serial_expected": "NB-CH04-6218",
+      "drawing_sheet": "M-401",
+      "grid": "C3",
+      "spot_id": "l4-plant"
+    }
+  ],
+  "po_lines": [
+    {
+      "po": "PO-26001",
+      "line": 1,
+      "item": "ITEM-001",
+      "description": "Water-cooled chiller",
+      "model": "YK-450-A",
+      "qty": 1,
+      "dest_spot_id": "l3-plant",
+      "tag": "CH-03"
+    },
+    {
+      "po": "PO-26001",
+      "line": 2,
+      "item": "ITEM-002",
+      "description": "Water-cooled chiller",
+      "model": "YK-450-AX",
+      "qty": 1,
+      "dest_spot_id": "l4-plant",
+      "tag": "CH-04"
+    },
+    {
+      "po": "PO-26001",
+      "line": 3,
+      "item": "ITEM-003",
+      "description": "Isolation valve",
+      "model": "IV-100",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26001",
+      "line": 4,
+      "item": "ITEM-004",
+      "description": "Vibration mount",
+      "model": "VM-24",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26001",
+      "line": 5,
+      "item": "ITEM-005",
+      "description": "Flow switch",
+      "model": "FS-08",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 1,
+      "item": "ITEM-006",
+      "description": "Supply air handler",
+      "model": "AHU-S36",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 2,
+      "item": "ITEM-007",
+      "description": "Return air handler",
+      "model": "AHU-R24",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 3,
+      "item": "ITEM-008",
+      "description": "Filter cassette",
+      "model": "FC-600",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 4,
+      "item": "ITEM-009",
+      "description": "Roof curb",
+      "model": "RC-900",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 5,
+      "item": "ITEM-010",
+      "description": "Flexible duct collar",
+      "model": "FDC-12",
+      "qty": 6,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 1,
+      "item": "ITEM-011",
+      "description": "Fire damper",
+      "model": "FD-24",
+      "qty": 12,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 2,
+      "item": "ITEM-012",
+      "description": "Fire damper actuator",
+      "model": "FDA-24",
+      "qty": 4,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 3,
+      "item": "ITEM-013",
+      "description": "Fire damper",
+      "model": "FD-18",
+      "qty": 8,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 4,
+      "item": "ITEM-014",
+      "description": "Access door",
+      "model": "AD-18",
+      "qty": 6,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 5,
+      "item": "ITEM-015",
+      "description": "Smoke damper",
+      "model": "SD-36",
+      "qty": 5,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 1,
+      "item": "ITEM-016",
+      "description": "Conduit carton",
+      "model": "EMT-25",
+      "qty": 5,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 2,
+      "item": "ITEM-017",
+      "description": "Conduit coupling carton",
+      "model": "EC-25",
+      "qty": 6,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 3,
+      "item": "ITEM-018",
+      "description": "Conduit carton",
+      "model": "EMT-32",
+      "qty": 14,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 4,
+      "item": "ITEM-019",
+      "description": "Connector carton",
+      "model": "CC-32",
+      "qty": 12,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 5,
+      "item": "ITEM-020",
+      "description": "Pull box",
+      "model": "PB-12",
+      "qty": 10,
+      "dest_spot_id": "l3-corridor",
+      "tag": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 1,
+      "item": "ITEM-021",
+      "description": "Variable-speed circulation pump",
+      "model": "PMP-VS80",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 2,
+      "item": "ITEM-022",
+      "description": "Circulation pump",
+      "model": "PMP-CS40",
+      "qty": 2,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 3,
+      "item": "ITEM-023",
+      "description": "Check valve",
+      "model": "CV-65",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 4,
+      "item": "ITEM-024",
+      "description": "Pump strainer",
+      "model": "PS-80",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 5,
+      "item": "ITEM-025",
+      "description": "Pressure gauge",
+      "model": "PG-16",
+      "qty": 6,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 1,
+      "item": "ITEM-026",
+      "description": "Steel pipe bundle",
+      "model": "SP-100",
+      "qty": 4,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 2,
+      "item": "ITEM-027",
+      "description": "Steel elbow carton",
+      "model": "SE-100",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 3,
+      "item": "ITEM-028",
+      "description": "Steel pipe bundle",
+      "model": "SP-80",
+      "qty": 12,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 4,
+      "item": "ITEM-029",
+      "description": "Steel flange carton",
+      "model": "SF-80",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 5,
+      "item": "ITEM-030",
+      "description": "Gasket carton",
+      "model": "GK-80",
+      "qty": 7,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 1,
+      "item": "ITEM-031",
+      "description": "Balancing valve",
+      "model": "BV-65",
+      "qty": 4,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 2,
+      "item": "ITEM-032",
+      "description": "Globe valve",
+      "model": "GV-40",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 3,
+      "item": "ITEM-033",
+      "description": "Butterfly valve",
+      "model": "BF-100",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 4,
+      "item": "ITEM-034",
+      "description": "Ball valve",
+      "model": "BL-32",
+      "qty": 6,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 5,
+      "item": "ITEM-035",
+      "description": "Valve actuator",
+      "model": "VA-24",
+      "qty": 9,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 1,
+      "item": "ITEM-036",
+      "description": "Copper pipe bundle",
+      "model": "CP-22",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 2,
+      "item": "ITEM-037",
+      "description": "Copper elbow carton",
+      "model": "CE-22",
+      "qty": 6,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 3,
+      "item": "ITEM-038",
+      "description": "Copper tee carton",
+      "model": "CT-28",
+      "qty": 5,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 4,
+      "item": "ITEM-039",
+      "description": "Pipe hanger carton",
+      "model": "PH-28",
+      "qty": 7,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 5,
+      "item": "ITEM-040",
+      "description": "Pipe sleeve",
+      "model": "PVS-50",
+      "qty": 8,
+      "dest_spot_id": "l4-plant",
+      "tag": null
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "DEL-001",
+      "po": "PO-26001",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    },
+    {
+      "id": "DEL-002",
+      "po": "PO-26002",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    },
+    {
+      "id": "DEL-003",
+      "po": "PO-26003",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    },
+    {
+      "id": "DEL-004",
+      "po": "PO-26004",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    },
+    {
+      "id": "DEL-005",
+      "po": "PO-26005",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    },
+    {
+      "id": "DEL-006",
+      "po": "PO-26006",
+      "date": "2026-05-14",
+      "carrier_device_id": "dcfd2e32-f25d-40da-be62-d78518a9cfa9"
+    }
+  ],
+  "delivery_lines": [
+    {
+      "po": "PO-26001",
+      "line": 1,
+      "delivery_id": "DEL-001",
+      "qty_recv": 1
+    },
+    {
+      "po": "PO-26001",
+      "line": 2,
+      "delivery_id": "DEL-001",
+      "qty_recv": 1
+    },
+    {
+      "po": "PO-26002",
+      "line": 1,
+      "delivery_id": "DEL-002",
+      "qty_recv": 2
+    },
+    {
+      "po": "PO-26002",
+      "line": 2,
+      "delivery_id": "DEL-002",
+      "qty_recv": 2
+    },
+    {
+      "po": "PO-26003",
+      "line": 1,
+      "delivery_id": "DEL-003",
+      "qty_recv": 10
+    },
+    {
+      "po": "PO-26003",
+      "line": 2,
+      "delivery_id": "DEL-003",
+      "qty_recv": 4
+    },
+    {
+      "po": "PO-26004",
+      "line": 1,
+      "delivery_id": "DEL-004",
+      "qty_recv": 5
+    },
+    {
+      "po": "PO-26004",
+      "line": 2,
+      "delivery_id": "DEL-004",
+      "qty_recv": 6
+    },
+    {
+      "po": "PO-26005",
+      "line": 1,
+      "delivery_id": "DEL-005",
+      "qty_recv": 2
+    },
+    {
+      "po": "PO-26005",
+      "line": 2,
+      "delivery_id": "DEL-005",
+      "qty_recv": 2
+    },
+    {
+      "po": "PO-26006",
+      "line": 1,
+      "delivery_id": "DEL-006",
+      "qty_recv": 4
+    },
+    {
+      "po": "PO-26006",
+      "line": 2,
+      "delivery_id": "DEL-006",
+      "qty_recv": 5
+    }
+  ],
+  "submittals": [
+    {
+      "po": "PO-26001",
+      "line": 1,
+      "id": "SUB-001-1",
+      "model": "YK-450-A",
+      "status": "approved",
+      "approved_spot_id": "l3-plant"
+    },
+    {
+      "po": "PO-26001",
+      "line": 2,
+      "id": "SUB-001-2",
+      "model": "YK-450-AX",
+      "status": "approved",
+      "approved_spot_id": "l4-plant"
+    },
+    {
+      "po": "PO-26001",
+      "line": 3,
+      "id": "SUB-001-3",
+      "model": "IV-100",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26001",
+      "line": 4,
+      "id": "SUB-001-4",
+      "model": "VM-24",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26001",
+      "line": 5,
+      "id": "SUB-001-5",
+      "model": "FS-08",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 1,
+      "id": "SUB-002-1",
+      "model": "AHU-S36",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 2,
+      "id": "SUB-002-2",
+      "model": "AHU-R24",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 3,
+      "id": "SUB-002-3",
+      "model": "FC-600",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 4,
+      "id": "SUB-002-4",
+      "model": "RC-900",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26002",
+      "line": 5,
+      "id": "SUB-002-5",
+      "model": "FDC-12",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 1,
+      "id": "SUB-003-1",
+      "model": "FD-24",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 2,
+      "id": "SUB-003-2",
+      "model": "FDA-24",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 3,
+      "id": "SUB-003-3",
+      "model": "FD-18",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 4,
+      "id": "SUB-003-4",
+      "model": "AD-18",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26003",
+      "line": 5,
+      "id": "SUB-003-5",
+      "model": "SD-36",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 1,
+      "id": "SUB-004-1",
+      "model": "EMT-25",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 2,
+      "id": "SUB-004-2",
+      "model": "EC-25",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 3,
+      "id": "SUB-004-3",
+      "model": "EMT-32",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 4,
+      "id": "SUB-004-4",
+      "model": "CC-32",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26004",
+      "line": 5,
+      "id": "SUB-004-5",
+      "model": "PB-12",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 1,
+      "id": "SUB-005-1",
+      "model": "PMP-VS80",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 2,
+      "id": "SUB-005-2",
+      "model": "PMP-CS40",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 3,
+      "id": "SUB-005-3",
+      "model": "CV-65",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 4,
+      "id": "SUB-005-4",
+      "model": "PS-80",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26005",
+      "line": 5,
+      "id": "SUB-005-5",
+      "model": "PG-16",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 1,
+      "id": "SUB-006-1",
+      "model": "SP-100",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 2,
+      "id": "SUB-006-2",
+      "model": "SE-100",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 3,
+      "id": "SUB-006-3",
+      "model": "SP-80",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 4,
+      "id": "SUB-006-4",
+      "model": "SF-80",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26006",
+      "line": 5,
+      "id": "SUB-006-5",
+      "model": "GK-80",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 1,
+      "id": "SUB-007-1",
+      "model": "BV-65",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 2,
+      "id": "SUB-007-2",
+      "model": "GV-40",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 3,
+      "id": "SUB-007-3",
+      "model": "BF-100",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 4,
+      "id": "SUB-007-4",
+      "model": "BL-32",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26007",
+      "line": 5,
+      "id": "SUB-007-5",
+      "model": "VA-24",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 1,
+      "id": "SUB-008-1",
+      "model": "CP-22",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 2,
+      "id": "SUB-008-2",
+      "model": "CE-22",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 3,
+      "id": "SUB-008-3",
+      "model": "CT-28",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 4,
+      "id": "SUB-008-4",
+      "model": "PH-28",
+      "status": "approved",
+      "approved_spot_id": null
+    },
+    {
+      "po": "PO-26008",
+      "line": 5,
+      "id": "SUB-008-5",
+      "model": "PVS-50",
+      "status": "approved",
+      "approved_spot_id": null
+    }
+  ],
+  "storage_records": [
+    {
+      "po": "PO-26001",
+      "line": 1,
+      "item": "ITEM-001",
+      "bay_spot_id": "warehouse-c02",
+      "qty": 1,
+      "scanned_at": "2026-05-14T09:01:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26001",
+      "line": 2,
+      "item": "ITEM-002",
+      "bay_spot_id": "warehouse-c04",
+      "qty": 1,
+      "scanned_at": "2026-05-14T09:01:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26001",
+      "line": 3,
+      "item": "ITEM-003",
+      "bay_spot_id": "warehouse-c19",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:01:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26001",
+      "line": 4,
+      "item": "ITEM-004",
+      "bay_spot_id": "warehouse-c16",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:01:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26001",
+      "line": 5,
+      "item": "ITEM-005",
+      "bay_spot_id": "warehouse-c02",
+      "qty": 2,
+      "scanned_at": "2026-05-14T09:01:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26002",
+      "line": 1,
+      "item": "ITEM-006",
+      "bay_spot_id": "warehouse-c01",
+      "qty": 2,
+      "scanned_at": "2026-05-14T09:02:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26002",
+      "line": 2,
+      "item": "ITEM-007",
+      "bay_spot_id": "warehouse-c08",
+      "qty": 2,
+      "scanned_at": "2026-05-14T09:02:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26002",
+      "line": 3,
+      "item": "ITEM-008",
+      "bay_spot_id": "warehouse-c15",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:02:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26002",
+      "line": 4,
+      "item": "ITEM-009",
+      "bay_spot_id": "warehouse-c20",
+      "qty": 2,
+      "scanned_at": "2026-05-14T09:02:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26002",
+      "line": 5,
+      "item": "ITEM-010",
+      "bay_spot_id": "warehouse-c19",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:02:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26003",
+      "line": 1,
+      "item": "ITEM-011",
+      "bay_spot_id": "warehouse-c02",
+      "qty": 10,
+      "scanned_at": "2026-05-14T09:03:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26003",
+      "line": 2,
+      "item": "ITEM-012",
+      "bay_spot_id": "warehouse-c03",
+      "qty": 4,
+      "scanned_at": "2026-05-14T09:03:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26003",
+      "line": 3,
+      "item": "ITEM-013",
+      "bay_spot_id": "warehouse-c11",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:03:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26003",
+      "line": 4,
+      "item": "ITEM-014",
+      "bay_spot_id": "warehouse-c05",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:03:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26003",
+      "line": 5,
+      "item": "ITEM-015",
+      "bay_spot_id": "warehouse-c09",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:03:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26004",
+      "line": 1,
+      "item": "ITEM-016",
+      "bay_spot_id": "warehouse-c04",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:04:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26004",
+      "line": 2,
+      "item": "ITEM-017",
+      "bay_spot_id": "warehouse-c01",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:04:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26004",
+      "line": 3,
+      "item": "ITEM-018",
+      "bay_spot_id": "warehouse-c10",
+      "qty": 14,
+      "scanned_at": "2026-05-14T09:04:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26004",
+      "line": 4,
+      "item": "ITEM-019",
+      "bay_spot_id": "warehouse-c09",
+      "qty": 12,
+      "scanned_at": "2026-05-14T09:04:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26004",
+      "line": 5,
+      "item": "ITEM-020",
+      "bay_spot_id": "warehouse-c05",
+      "qty": 10,
+      "scanned_at": "2026-05-14T09:04:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26005",
+      "line": 2,
+      "item": "ITEM-022",
+      "bay_spot_id": "warehouse-c04",
+      "qty": 2,
+      "scanned_at": "2026-05-14T09:05:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26005",
+      "line": 3,
+      "item": "ITEM-023",
+      "bay_spot_id": "warehouse-c19",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:05:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26005",
+      "line": 4,
+      "item": "ITEM-024",
+      "bay_spot_id": "warehouse-c07",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:05:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26005",
+      "line": 5,
+      "item": "ITEM-025",
+      "bay_spot_id": "warehouse-c20",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:05:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26006",
+      "line": 1,
+      "item": "ITEM-026",
+      "bay_spot_id": "warehouse-c16",
+      "qty": 4,
+      "scanned_at": "2026-05-14T09:06:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26006",
+      "line": 2,
+      "item": "ITEM-027",
+      "bay_spot_id": "warehouse-c20",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:06:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26006",
+      "line": 3,
+      "item": "ITEM-028",
+      "bay_spot_id": "warehouse-c04",
+      "qty": 12,
+      "scanned_at": "2026-05-14T09:06:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26006",
+      "line": 4,
+      "item": "ITEM-029",
+      "bay_spot_id": "warehouse-c13",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:06:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26006",
+      "line": 5,
+      "item": "ITEM-030",
+      "bay_spot_id": "warehouse-c06",
+      "qty": 7,
+      "scanned_at": "2026-05-14T09:06:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26007",
+      "line": 1,
+      "item": "ITEM-031",
+      "bay_spot_id": "warehouse-c02",
+      "qty": 4,
+      "scanned_at": "2026-05-14T09:07:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26007",
+      "line": 2,
+      "item": "ITEM-032",
+      "bay_spot_id": "warehouse-c07",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:07:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26007",
+      "line": 3,
+      "item": "ITEM-033",
+      "bay_spot_id": "warehouse-c03",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:07:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26007",
+      "line": 4,
+      "item": "ITEM-034",
+      "bay_spot_id": "warehouse-c07",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:07:04+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26007",
+      "line": 5,
+      "item": "ITEM-035",
+      "bay_spot_id": "warehouse-c14",
+      "qty": 9,
+      "scanned_at": "2026-05-14T09:07:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26008",
+      "line": 1,
+      "item": "ITEM-036",
+      "bay_spot_id": "warehouse-c17",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:08:01+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26008",
+      "line": 2,
+      "item": "ITEM-037",
+      "bay_spot_id": "warehouse-c01",
+      "qty": 6,
+      "scanned_at": "2026-05-14T09:08:02+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26008",
+      "line": 3,
+      "item": "ITEM-038",
+      "bay_spot_id": "warehouse-c10",
+      "qty": 5,
+      "scanned_at": "2026-05-14T09:08:03+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    },
+    {
+      "po": "PO-26008",
+      "line": 5,
+      "item": "ITEM-040",
+      "bay_spot_id": "warehouse-c14",
+      "qty": 8,
+      "scanned_at": "2026-05-14T09:08:05+00:00",
+      "scanner_device_id": "64fd0fcc-251e-494b-a22d-86a2d6ab16dd"
+    }
+  ],
+  "schedule_activities": [
+    {
+      "id": "ACT-040",
+      "spot_id": "l4-plant",
+      "tag": null,
+      "name": "Clear chiller access",
+      "start": "2026-05-14T08:00:00+00:00",
+      "end": "2026-05-14T09:30:00+00:00",
+      "predecessor_id": null
+    },
+    {
+      "id": "ACT-043",
+      "spot_id": "l3-plant",
+      "tag": "CH-03",
+      "name": "Set CH-03",
+      "start": "2026-05-14T10:00:00+00:00",
+      "end": "2026-05-14T12:00:00+00:00",
+      "predecessor_id": null
+    },
+    {
+      "id": "ACT-044",
+      "spot_id": "l4-plant",
+      "tag": "CH-04",
+      "name": "Set CH-04",
+      "start": "2026-05-14T10:00:00+00:00",
+      "end": "2026-05-14T12:00:00+00:00",
+      "predecessor_id": "ACT-040"
+    }
+  ]
+}

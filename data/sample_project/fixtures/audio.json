@@ -1,0 +1,50 @@
+{
+  "audio/site-walk-01.wav": [
+    {
+      "id": "site-walk-01-transcript",
+      "kind": "transcript",
+      "value": [
+        {
+          "text": "Mechanical site walk, East Wing, level three.",
+          "t_start": 0.0,
+          "t_end": 3.889
+        },
+        {
+          "text": "Mechanical lead: Keep CH-03 in the L3 plant room per drawing M-301.",
+          "t_start": 4.139,
+          "t_end": 10.959
+        }
+      ],
+      "confidence": 1.0,
+      "source_image_id": "audio/site-walk-01.wav",
+      "raw": {
+        "fixture": true,
+        "synthetic_tts": true
+      }
+    }
+  ],
+  "audio/site-walk-02.wav": [
+    {
+      "id": "site-walk-02-transcript",
+      "kind": "transcript",
+      "value": [
+        {
+          "text": "Follow-up site walk at the East Wing plant rooms.",
+          "t_start": 0.0,
+          "t_end": 3.75
+        },
+        {
+          "text": "Owner call at 10:42: Swap CH-04 to the L3 plant room. PO revision to follow.",
+          "t_start": 4.0,
+          "t_end": 12.435
+        }
+      ],
+      "confidence": 1.0,
+      "source_image_id": "audio/site-walk-02.wav",
+      "raw": {
+        "fixture": true,
+        "synthetic_tts": true
+      }
+    }
+  ]
+}

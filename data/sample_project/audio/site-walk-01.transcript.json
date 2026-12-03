@@ -1,0 +1,15 @@
+{
+  "recording": "audio/site-walk-01.wav",
+  "segments": [
+    {
+      "text": "Mechanical site walk, East Wing, level three.",
+      "t_start": 0.0,
+      "t_end": 3.889
+    },
+    {
+      "text": "Mechanical lead: Keep CH-03 in the L3 plant room per drawing M-301.",
+      "t_start": 4.139,
+      "t_end": 10.959
+    }
+  ]
+}

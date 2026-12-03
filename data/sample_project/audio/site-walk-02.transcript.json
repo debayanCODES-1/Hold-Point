@@ -1,0 +1,15 @@
+{
+  "recording": "audio/site-walk-02.wav",
+  "segments": [
+    {
+      "text": "Follow-up site walk at the East Wing plant rooms.",
+      "t_start": 0.0,
+      "t_end": 3.75
+    },
+    {
+      "text": "Owner call at 10:42: Swap CH-04 to the L3 plant room. PO revision to follow.",
+      "t_start": 4.0,
+      "t_end": 12.435
+    }
+  ]
+}

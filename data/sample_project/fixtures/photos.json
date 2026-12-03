@@ -1,0 +1,798 @@
+{
+  "photos/ch03-clean.png": [
+    {
+      "id": "ch03-clean-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/ch03-clean.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch03-clean-tag",
+      "kind": "tag",
+      "value": "CH-03",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch03-clean-model",
+      "kind": "model",
+      "value": "YK-450-A",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch03-clean-serial",
+      "kind": "serial",
+      "value": "NB-CH03-6217",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/ch04-clean.png": [
+    {
+      "id": "ch04-clean-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/ch04-clean.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-tag",
+      "kind": "tag",
+      "value": "CH-04",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-model",
+      "kind": "model",
+      "value": "YK-450-AX",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-serial",
+      "kind": "serial",
+      "value": "NB-CH04-6218",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/ch04-blurred.png": [
+    {
+      "id": "ch04-blurred-image_quality",
+      "kind": "image_quality",
+      "value": "blur",
+      "confidence": 1.0,
+      "source_image_id": "photos/ch04-blurred.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-blurred-tag",
+      "kind": "tag",
+      "value": "CH-04",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-blurred-model",
+      "kind": "model",
+      "value": "YK-450-AX",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-blurred-serial",
+      "kind": "serial",
+      "value": "NB-CH04-6218",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/ch04-glare.png": [
+    {
+      "id": "ch04-glare-image_quality",
+      "kind": "image_quality",
+      "value": "glare",
+      "confidence": 1.0,
+      "source_image_id": "photos/ch04-glare.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-tag",
+      "kind": "tag",
+      "value": "CH-04",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-model",
+      "kind": "model",
+      "value": "YK-450-AX",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-serial",
+      "kind": "serial",
+      "value": "NB-CH04-6218",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/ch04-rotated.png": [
+    {
+      "id": "ch04-rotated-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/ch04-rotated.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-rotated-tag",
+      "kind": "tag",
+      "value": "CH-04",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        176,
+        160,
+        222,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-rotated-model",
+      "kind": "model",
+      "value": "YK-450-AX",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        237,
+        160,
+        283,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-rotated-serial",
+      "kind": "serial",
+      "value": "NB-CH04-6218",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        298,
+        160,
+        344,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/chiller-model-only.png": [
+    {
+      "id": "chiller-model-only-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/chiller-model-only.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "chiller-model-only-model",
+      "kind": "model",
+      "value": "YK-450",
+      "confidence": 0.98,
+      "source_image_id": "photos/chiller-model-only.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/unlisted-chiller.png": [
+    {
+      "id": "unlisted-chiller-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "unlisted-chiller-tag",
+      "kind": "tag",
+      "value": "CH-99",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "unlisted-chiller-model",
+      "kind": "model",
+      "value": "ZZ-900",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "unlisted-chiller-serial",
+      "kind": "serial",
+      "value": "NB-UNKNOWN-900",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-001-packing-slip.png": [
+    {
+      "id": "del-001-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-001-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-001-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-001",
+        "po": "PO-26001",
+        "lines": [
+          {
+            "line": 1,
+            "model": "YK-450-A",
+            "shipped_qty": 1
+          },
+          {
+            "line": 2,
+            "model": "YK-450-AX",
+            "shipped_qty": 1
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-001-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-001-counts.png": [
+    {
+      "id": "del-001-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-001-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-001-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 1
+        },
+        {
+          "line": 2,
+          "qty": 1
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-001-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-002-packing-slip.png": [
+    {
+      "id": "del-002-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-002-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-002-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-002",
+        "po": "PO-26002",
+        "lines": [
+          {
+            "line": 1,
+            "model": "AHU-S36",
+            "shipped_qty": 2
+          },
+          {
+            "line": 2,
+            "model": "AHU-R24",
+            "shipped_qty": 2
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-002-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-002-counts.png": [
+    {
+      "id": "del-002-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-002-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-002-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 2
+        },
+        {
+          "line": 2,
+          "qty": 2
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-002-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-003-packing-slip.png": [
+    {
+      "id": "del-003-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-003-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-003-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-003",
+        "po": "PO-26003",
+        "lines": [
+          {
+            "line": 1,
+            "model": "FD-24",
+            "shipped_qty": 12
+          },
+          {
+            "line": 2,
+            "model": "FDA-24",
+            "shipped_qty": 4
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-003-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-003-counts.png": [
+    {
+      "id": "del-003-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-003-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-003-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 10
+        },
+        {
+          "line": 2,
+          "qty": 4
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-003-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-004-packing-slip.png": [
+    {
+      "id": "del-004-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-004-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-004-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-004",
+        "po": "PO-26004",
+        "lines": [
+          {
+            "line": 1,
+            "model": "EMT-25",
+            "shipped_qty": 5
+          },
+          {
+            "line": 2,
+            "model": "EC-25",
+            "shipped_qty": 6
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-004-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-004-counts.png": [
+    {
+      "id": "del-004-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-004-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-004-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 5
+        },
+        {
+          "line": 2,
+          "qty": 6
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-004-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-005-packing-slip.png": [
+    {
+      "id": "del-005-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-005-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-005-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-005",
+        "po": "PO-26005",
+        "lines": [
+          {
+            "line": 1,
+            "model": "PMP-VS65",
+            "shipped_qty": 2
+          },
+          {
+            "line": 2,
+            "model": "PMP-CS40",
+            "shipped_qty": 2
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-005-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-005-counts.png": [
+    {
+      "id": "del-005-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-005-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-005-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 2
+        },
+        {
+          "line": 2,
+          "qty": 2
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-005-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-006-packing-slip.png": [
+    {
+      "id": "del-006-packing-slip-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-006-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-006-packing-slip-packing_slip",
+      "kind": "packing_slip",
+      "value": {
+        "delivery_id": "DEL-006",
+        "po": "PO-26006",
+        "lines": [
+          {
+            "line": 1,
+            "model": "SP-100",
+            "shipped_qty": 4
+          },
+          {
+            "line": 2,
+            "model": "SE-100",
+            "shipped_qty": 5
+          }
+        ]
+      },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-006-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ],
+  "photos/del-006-counts.png": [
+    {
+      "id": "del-006-counts-image_quality",
+      "kind": "image_quality",
+      "value": "clear",
+      "confidence": 1.0,
+      "source_image_id": "photos/del-006-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-006-counts-counts",
+      "kind": "counts",
+      "value": [
+        {
+          "line": 1,
+          "qty": 4
+        },
+        {
+          "line": 2,
+          "qty": 5
+        }
+      ],
+      "confidence": 0.99,
+      "source_image_id": "photos/del-006-counts.png",
+      "raw": {
+        "fixture": true
+      }
+    }
+  ]
+}

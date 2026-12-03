@@ -1,0 +1,63 @@
+{
+  "project": "Northbank Hospital East Wing",
+  "seed": 450,
+  "fixture_time": "2026-05-14T10:45:00+00:00",
+  "anchors": {
+    "gate-a": {
+      "path": "qr/gate-a.png",
+      "qr_payload": "HP1|spot:gate-a|39224908"
+    },
+    "l3-plant": {
+      "path": "qr/l3-plant.png",
+      "qr_payload": "HP1|spot:l3-plant|631F31B0"
+    },
+    "l4-plant": {
+      "path": "qr/l4-plant.png",
+      "qr_payload": "HP1|spot:l4-plant|A6B80F3E"
+    },
+    "l3-corridor": {
+      "path": "qr/l3-corridor.png",
+      "qr_payload": "HP1|spot:l3-corridor|23078003"
+    },
+    "warehouse-c01": {
+      "path": "qr/warehouse-c01.png",
+      "qr_payload": "HP1|spot:warehouse-c01|99AE759C"
+    },
+    "warehouse-c02": {
+      "path": "qr/warehouse-c02.png",
+      "qr_payload": "HP1|spot:warehouse-c02|00A72426"
+    }
+  },
+  "drawings": {
+    "M-301": {
+      "path": "drawings/M-301.png",
+      "grids": {
+        "B2": {
+          "tag": "CH-03",
+          "spot_id": "l3-plant",
+          "bbox": [
+            384,
+            305,
+            684,
+            480
+          ]
+        }
+      }
+    },
+    "M-401": {
+      "path": "drawings/M-401.png",
+      "grids": {
+        "C3": {
+          "tag": "CH-04",
+          "spot_id": "l4-plant",
+          "bbox": [
+            684,
+            480,
+            984,
+            655
+          ]
+        }
+      }
+    }
+  }
+}
