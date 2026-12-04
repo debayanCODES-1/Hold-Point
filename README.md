@@ -1,8 +1,8 @@
 # Hold Point
 
-Hold Point is a construction-site pre-flight check for actions that are costly to reverse. Phase 1 provides the database schema, API health endpoint, and an offline synthetic project kit for the fictional Northbank Hospital East Wing.
+Hold Point is a construction-site pre-flight check for actions that are costly to reverse. The prototype includes the project schema and offline perception for the fictional Northbank Hospital East Wing.
 
-## Run Phase 1
+## Run the prototype
 
 From the `holdpoint` directory with Python 3.11 and GNU Make available, activate a Python 3.11 virtual environment and run these commands.
 
@@ -26,6 +26,25 @@ python -m uvicorn backend.app.main:app --reload
 
 The API exposes `/health`, `/docs`, and `/openapi.json` on `127.0.0.1:8000`. Use `make PYTHON=path/to/python` with any target to select a different Python executable.
 
+## Inspect a fixture
+
+Run this from a Python session in the project directory.
+
+```python
+from backend.app.perception import get_perception
+
+perception = get_perception()
+image = perception.inspect_image("photos/ch04-glare.png")
+print(image.abstain_reason, image.next_step)
+
+transcript, = perception.asr.transcribe("audio/site-walk-02.wav")
+print(transcript.value[1])  # CH-04 move, starting 4.000 seconds into the clip
+```
+
+`inspect_image` first checks the shipped quality readings. They must agree and have confidence of at least 0.80. Blur and glare each produce a specific retake instruction. On a clear image, OCR confidence below 0.90 triggers a close-up retake. A usable inspection means the observations are available for subsequent checks.
+
+OCR, document extraction, counting, quality assessment, and ASR each have a provider interface. The fixture providers read the project's precomputed observations. Parsed nameplate and packing-slip fields carry the source OCR observation ID. Counts retain their line numbers, and transcripts retain their recording-relative timestamps. Phase 2 supports `FIXTURE_MODE=1`.
+
 ## Synthetic project kit
 
 - `data/sample_project/records/` contains 40 PO lines across eight purchase orders, six deliveries, approved submittals, equipment tags, schedule rows, and storage scans. `ITEM-021` and `ITEM-039` have no putaway records.
@@ -37,4 +56,4 @@ The API exposes `/health`, `/docs`, and `/openapi.json` on `127.0.0.1:8000`. Use
 
 The generator uses seed `450` for the synthetic inventory placement and device UUIDs. Use `python -m data.generate --seed 450 --output path/to/kit` to reproduce the kit separately. The bundled WAVs in `data/tts/` are copied byte for byte. To reauthor them from text, run `python -m data.make_tts --library path/to/libespeak-ng.dll` with a local eSpeak NG library, then regenerate the kit. If the voice data lives separately, pass `--data-dir` with the directory containing `espeak-ng-data`. [eSpeak NG project](https://github.com/espeak-ng/espeak-ng)
 
-See [PRIVACY.md](PRIVACY.md) for what Phase 1 stores.
+For details on the stored data, see [PRIVACY.md](PRIVACY.md).

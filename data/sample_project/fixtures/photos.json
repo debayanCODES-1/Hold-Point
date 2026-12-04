@@ -57,6 +57,54 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "ch03-clean-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-03",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch03-clean-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450-A",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch03-clean-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-CH03-6217",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch03-clean.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/ch04-clean.png": [
@@ -106,6 +154,54 @@
       "id": "ch04-clean-serial",
       "kind": "serial",
       "value": "NB-CH04-6218",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-04",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450-AX",
+      "confidence": 0.99,
+      "source_image_id": "photos/ch04-clean.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-clean-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-CH04-6218",
       "confidence": 0.99,
       "source_image_id": "photos/ch04-clean.png",
       "bbox": [
@@ -177,6 +273,54 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "ch04-blurred-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-04",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-blurred-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450-AX",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-blurred-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-CH04-6218",
+      "confidence": 0.36,
+      "source_image_id": "photos/ch04-blurred.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/ch04-glare.png": [
@@ -226,6 +370,54 @@
       "id": "ch04-glare-serial",
       "kind": "serial",
       "value": "NB-CH04-6218",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-04",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450-AX",
+      "confidence": 0.43,
+      "source_image_id": "photos/ch04-glare.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-glare-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-CH04-6218",
       "confidence": 0.43,
       "source_image_id": "photos/ch04-glare.png",
       "bbox": [
@@ -297,6 +489,54 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "ch04-rotated-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-04",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        176,
+        160,
+        222,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-rotated-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450-AX",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        237,
+        160,
+        283,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "ch04-rotated-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-CH04-6218",
+      "confidence": 0.97,
+      "source_image_id": "photos/ch04-rotated.png",
+      "bbox": [
+        298,
+        160,
+        344,
+        497
+      ],
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/chiller-model-only.png": [
@@ -314,6 +554,22 @@
       "id": "chiller-model-only-model",
       "kind": "model",
       "value": "YK-450",
+      "confidence": 0.98,
+      "source_image_id": "photos/chiller-model-only.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "chiller-model-only-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL YK-450",
       "confidence": 0.98,
       "source_image_id": "photos/chiller-model-only.png",
       "bbox": [
@@ -385,6 +641,54 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "unlisted-chiller-tag-ocr-text",
+      "kind": "ocr_text",
+      "value": "TAG CH-99",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        176,
+        640,
+        222
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "unlisted-chiller-model-ocr-text",
+      "kind": "ocr_text",
+      "value": "MODEL ZZ-900",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        237,
+        640,
+        283
+      ],
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "unlisted-chiller-serial-ocr-text",
+      "kind": "ocr_text",
+      "value": "SERIAL NB-UNKNOWN-900",
+      "confidence": 0.98,
+      "source_image_id": "photos/unlisted-chiller.png",
+      "bbox": [
+        303,
+        298,
+        640,
+        344
+      ],
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/del-001-packing-slip.png": [
@@ -417,6 +721,16 @@
           }
         ]
       },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-001-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-001-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-001  PO-26001\nLINE  MODEL  SHIPPED\n1  YK-450-A  1\n2  YK-450-AX  1",
       "confidence": 0.99,
       "source_image_id": "photos/del-001-packing-slip.png",
       "raw": {
@@ -490,6 +804,16 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "del-002-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-002  PO-26002\nLINE  MODEL  SHIPPED\n1  AHU-S36  2\n2  AHU-R24  2",
+      "confidence": 0.99,
+      "source_image_id": "photos/del-002-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/del-002-counts.png": [
@@ -553,6 +877,16 @@
           }
         ]
       },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-003-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-003-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-003  PO-26003\nLINE  MODEL  SHIPPED\n1  FD-24  12\n2  FDA-24  4",
       "confidence": 0.99,
       "source_image_id": "photos/del-003-packing-slip.png",
       "raw": {
@@ -626,6 +960,16 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "del-004-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-004  PO-26004\nLINE  MODEL  SHIPPED\n1  EMT-25  5\n2  EC-25  6",
+      "confidence": 0.99,
+      "source_image_id": "photos/del-004-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/del-004-counts.png": [
@@ -694,6 +1038,16 @@
       "raw": {
         "fixture": true
       }
+    },
+    {
+      "id": "del-005-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-005  PO-26005\nLINE  MODEL  SHIPPED\n1  PMP-VS65  2\n2  PMP-CS40  2",
+      "confidence": 0.99,
+      "source_image_id": "photos/del-005-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
     }
   ],
   "photos/del-005-counts.png": [
@@ -757,6 +1111,16 @@
           }
         ]
       },
+      "confidence": 0.99,
+      "source_image_id": "photos/del-006-packing-slip.png",
+      "raw": {
+        "fixture": true
+      }
+    },
+    {
+      "id": "del-006-packing-slip-packing_slip-ocr-text",
+      "kind": "ocr_text",
+      "value": "DEL-006  PO-26006\nLINE  MODEL  SHIPPED\n1  SP-100  4\n2  SE-100  5",
       "confidence": 0.99,
       "source_image_id": "photos/del-006-packing-slip.png",
       "raw": {

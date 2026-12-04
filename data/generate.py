@@ -7,6 +7,9 @@ from pathlib import Path
 import qrcode
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from backend.app.perception.fixture_text import OCR_FIELD_KINDS, fixture_ocr_text
+from backend.app.schemas import Observation
+
 from .project import FIXTURE_TIME, PRINTABLE_SPOTS, PROJECT_NAME, SEED, make_records
 
 
@@ -231,9 +234,13 @@ def generate(output: Path = DEFAULT_OUTPUT, seed: int = SEED) -> None:
         "anchors": make_qr_images(output, records["spots"]),
         "drawings": make_drawings(output, equipment, spots),
     })
-    write_json(output / "fixtures" / "photos.json", {
+    photos = {
         **make_nameplates(output, equipment), **make_delivery_images(output, deliveries),
-    })
+    }
+    for readings in photos.values():
+        fields = [Observation.model_validate(row) for row in readings if row["kind"] in OCR_FIELD_KINDS]
+        readings.extend(fixture_ocr_text(field).model_dump(mode="json", exclude_none=True) for field in fields)
+    write_json(output / "fixtures" / "photos.json", photos)
     write_json(output / "fixtures" / "audio.json", make_audio(output))
 
 
