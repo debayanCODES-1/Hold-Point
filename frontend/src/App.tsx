@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Activity, AudioLines, Boxes, Building2, ChevronRight, ClipboardCheck, Clock3, Component, Crosshair, History, Layers3, LayoutDashboard, MapPin, Menu, PackageSearch, QrCode, ScanLine, Truck, WifiOff } from 'lucide-react'
+import DemoSignIn from './DemoSignIn'
 import PlantScene from './PlantScene'
 import Capture from './Capture'
 import { api, anchorName, errorText, pretty, resultName, timeLabel, type Catalog, type Screen, type Spot, type Verdict } from './api'
@@ -28,6 +29,12 @@ function Brand() {
 }
 
 export default function App() {
+  const [demoSession, setDemoSession] = useState(() => sessionStorage.getItem('hold-point-demo-session') === 'active')
+  if (!demoSession) return <DemoSignIn onContinue={() => { sessionStorage.setItem('hold-point-demo-session', 'active'); setDemoSession(true) }}/>
+  return <FieldConsole onExitDemo={() => { sessionStorage.removeItem('hold-point-demo-session'); setDemoSession(false) }}/>
+}
+
+function FieldConsole({onExitDemo}: {onExitDemo: () => void}) {
   const [screen, setScreen] = useState<Screen>(currentScreen)
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [bootError, setBootError] = useState('')
@@ -69,7 +76,10 @@ export default function App() {
       <header className="topbar">
         <button className="icon-btn menu-toggle" onClick={() => setMobileNav(true)} aria-label="Open navigation"><Menu size={22}/></button>
         <span className="breadcrumb"><Layers3 size={16}/><span>Workspace</span><span className="slash">/</span><b>{title}</b></span>
-        <div className="mode-tag">{online ? <span className="live-dot"/> : <WifiOff size={14}/>} {online ? 'Fixture mode' : 'Offline'}</div>
+        <div className="topbar-actions">
+          <div className="mode-tag">{online ? <span className="live-dot"/> : <WifiOff size={14}/>} {online ? 'Fixture mode' : 'Offline'}</div>
+          <button className="demo-exit" type="button" onClick={onExitDemo}>Exit demo</button>
+        </div>
       </header>
       <main id="content" tabIndex={-1} className="main-content">
         {bootError ? <Failure message={bootError} retry={() => void load()}/> : !catalog ? <Pending/> : <>

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: hold-point
+    runtime: docker
+    plan: starter
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    disk:
+      name: holdpoint-data
+      mountPath: /var/lib/holdpoint
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:////var/lib/holdpoint/holdpoint.db
+      - key: FIXTURE_MODE
+        value: "1"

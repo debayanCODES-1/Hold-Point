@@ -1,6 +1,24 @@
-# Hold Point
+<div align="center">
+
+<h1>🏗️ Hold Point</h1>
+<h3>Clarity before commitment.</h3>
+<p><strong>A field operations console for the decisions that are costly to reverse.</strong></p>
+<p>Evidence-backed checks · Project-aware decisions · Clear next steps</p>
+<p>
+  <a href="https://github.com/debayanCODES-1/Hold-Point/actions/workflows/verify.yml"><img alt="Verification workflow" src="https://github.com/debayanCODES-1/Hold-Point/actions/workflows/verify.yml/badge.svg?branch=main"></a>
+  <img alt="Python 3.11" src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/Frontend-React-149ECA?logo=react&logoColor=white">
+  <img alt="Render deploy" src="https://img.shields.io/badge/Deploy-Render-46E3B7?logo=render&logoColor=081B18">
+</p>
+<p><a href="#start-the-complete-app">Get started</a> · <a href="#three-minute-walkthrough">Walkthrough</a> · <a href="#deployment">Deploy</a></p>
+
+</div>
+
+---
 
 Hold Point checks construction equipment, deliveries, and storage locations against the Northbank Hospital East Wing project records. The mobile field console includes an interactive 3D chiller, printable QR anchors, evidence-backed verdicts, a decision ledger, and downloadable action drafts.
+
+> **Demo access only:** the sign-in screen is a client-side preview gate, not authentication or authorization. It collects no password. Keep this synthetic demo private or behind your organization's access controls; never use the gate to protect real project data.
 
 ## Start the complete app
 
@@ -67,10 +85,22 @@ npm --prefix frontend run build
 
 The evaluation exercises the HTTP routes against isolated project databases. It checks the expected verdict and reason for each case, calculates mismatch precision and recall, and fails on missing provenance. [Evaluation report](eval/report.md)
 
+## Colab training demo
+
+[Open the synthetic image-quality notebook in Colab](https://colab.research.google.com/github/debayanCODES-1/Hold-Point/blob/main/notebooks/colab_image_quality_demo.ipynb). Run all cells to install the ML packages, generate toy clear/blur/glare patterns, train a small classifier, and download its artifact.
+
+The notebook evaluates only its generated patterns. Its score does not describe jobsite photos and the model is not suitable for field decisions. See [`notebooks/colab_image_quality_demo.ipynb`](notebooks/colab_image_quality_demo.ipynb) for details.
+
 ## Deployment
 
-The root Dockerfile builds the locked frontend dependencies in a Node stage and runs FastAPI as an unprivileged user in a Python stage. The container listens on `PORT` (default 8000). Mount writable persistent storage at `/var/lib/holdpoint` for the SQLite database. The kit and UI are baked into the image. Use one service replica with SQLite.
+The root Dockerfile builds the locked frontend dependencies in a Node stage and runs FastAPI as an unprivileged user in a Python stage. The container listens on `PORT` (default 8000). Mount writable persistent storage at `/var/lib/holdpoint` for the SQLite database. The startup entry point sets ownership on the mounted directory before dropping privileges. The kit and UI are baked into the image. Use one service replica with SQLite.
 
 Compose binds localhost by default. To use a phone camera at a hosted site, route the HTTPS origin to the service through the host's TLS proxy. Keep the demo on a private or access-controlled origin when sharing mutable ledger and check history. Use `GET /health` for health checks, `/docs` for interactive API documentation, and `/openapi.json` for the schema. Browser installation caches the app shell. Submitting checks requires a connection to the running project server, which can be on the same local network without internet.
 
 The supported deployment uses `FIXTURE_MODE=1`. The printed QR camera uses actual QR decoding. Real photo captures produce an on-device protected preview and an unverifiable response. OCR, ASR, counting, and document extraction use the bundled synthetic readings. [Privacy and data handling](PRIVACY.md)
+
+### Deploy with Render
+
+The repository includes a Render Blueprint in [`render.yaml`](render.yaml). To deploy, push this branch to GitHub, then select **New → Blueprint** in Render and connect this repository. Review the service and persistent disk, then apply the Blueprint. Render builds the Dockerfile, checks `/health`, and deploys commits from `main`.
+
+The Blueprint uses a Starter web service and a 1 GB persistent disk; check current Render pricing before applying it. SQLite is intended for a single service instance. Demo access is public client-side access, so keep the service private or add platform-level access control before sharing it. Do not put credentials in the Blueprint or commit secrets.
