@@ -22,5 +22,12 @@
       "t_start": 4.0,
       "t_end": 12.435
     }
+  ],
+  "warehouse-query": [
+    {
+      "text": "Where is ITEM-011?",
+      "t_start": 0.0,
+      "t_end": 2.254
+    }
   ]
 }

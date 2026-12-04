@@ -1,0 +1,37 @@
+.hp-capture {
+  width: min(92vw, 420px);
+  max-height: 90dvh;
+  overflow: auto;
+  margin: auto;
+  padding: 0;
+  color: #edf4ef;
+  background: #11262b;
+  border: 1px solid #496367;
+  border-radius: 17px;
+  box-shadow: 0 25px 90px #000a;
+}
+.hp-capture::backdrop {background:#041216cc;backdrop-filter:blur(5px)}
+.hp-capture-inner {padding: 22px}
+.hp-capture-top,.hp-capture-actions {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hp-capture h2 {margin:0;color:#f3f7f1;font:600 22px/1.15 system-ui,sans-serif}
+.hp-capture p {font:400 15px/1.5 system-ui,sans-serif;color:#bacbc8;margin:10px 0 16px}
+.hp-capture button {border:1px solid #607573;border-radius:8px;background:#253c3e;color:#e9f4e9;min-height:42px;padding:0 14px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer}
+.hp-capture button:focus-visible,.hp-capture input:focus-visible {outline:2px solid #d6f67e;outline-offset:2px}
+.hp-capture button:disabled {opacity:.7;cursor:wait}
+.hp-capture .hp-close-capture {font-size:24px;min-width:38px;min-height:38px;padding:0}
+.hp-camera-stage {height:180px;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at center,#274446,#122326);border:1px solid #385256;border-radius:11px;overflow:hidden;margin:12px 0}
+.hp-camera-stage canvas,.hp-camera-stage video {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hp-camera-stage [hidden] {display:none}
+.hp-camera-stage.is-private video {filter:blur(35px);transform:scale(1.2)}
+.hp-camera-stage.is-private canvas {filter:blur(14px);transform:scale(1.16)}
+.hp-lens-icon {width:48px;height:35px;border:2px solid #809e99;border-radius:7px;position:relative}
+.hp-lens-icon::after {content:"";position:absolute;top:6px;left:13px;width:18px;height:18px;border-radius:50%;border:2px solid #a3bcb2}
+.hp-lens-icon::before {content:"";position:absolute;top:-8px;left:7px;width:17px;height:6px;border:2px solid #809e99;border-bottom:0;border-radius:4px 4px 0 0}
+.hp-qr-guide {width:110px;height:110px;box-shadow:0 0 0 200px #0003;border:2px dashed #d3f384;border-radius:12px;z-index:1}
+.hp-capture .hp-capture-main {width:100%;background:#cbed74;border-color:#cbed74;color:#1c2c23}
+.hp-capture .hp-capture-secondary {width:100%}
+.hp-capture .hp-capture-status {color:#f0d38d}
+.hp-capture .hp-manual-toggle {padding:0;border:none;background:transparent;color:#caf185;text-decoration:underline;text-underline-offset:3px}
+.hp-manual-qr form {display:grid;gap:8px}
+.hp-manual-qr label {font:500 14px/1.3 system-ui,sans-serif}
+.hp-manual-qr input {border:1px solid #70827e;border-radius:8px;background:#0e2024;color:#eef3ed;min-height:42px;padding:0 10px;font:14px/1.4 ui-monospace,monospace}

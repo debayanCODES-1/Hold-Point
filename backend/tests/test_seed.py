@@ -126,7 +126,9 @@ def test_only_the_staged_delivery_lines_disagree(kit):
 
 def test_audio_transcripts_reference_playable_ranges(kit):
     fixtures = read_json(kit / "fixtures/audio.json")
-    assert len(fixtures) == 2
+    assert set(fixtures) == {
+        "audio/site-walk-01.wav", "audio/site-walk-02.wav", "audio/warehouse-query.wav",
+    }
     for asset, observations in fixtures.items():
         audio = kit / asset
         transcript = read_json(audio.with_suffix(".transcript.json"))

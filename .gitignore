@@ -7,3 +7,5 @@ data/*.db
 data/*.db-*
 node_modules/
 dist/
+output/playwright/
+.playwright-cli/

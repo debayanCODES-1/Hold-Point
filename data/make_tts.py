@@ -9,6 +9,9 @@ from .generate import DATA_DIR, write_json
 
 
 SCRIPTS = {
+    "warehouse-query": (
+        ("Where is ITEM-011?", "Where is item zero one one?"),
+    ),
     "site-walk-01": (
         ("Mechanical site walk, East Wing, level three.", None),
         ("Mechanical lead: Keep CH-03 in the L3 plant room per drawing M-301.",

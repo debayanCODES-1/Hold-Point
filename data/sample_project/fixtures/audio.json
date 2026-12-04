@@ -46,5 +46,24 @@
         "synthetic_tts": true
       }
     }
+  ],
+  "audio/warehouse-query.wav": [
+    {
+      "id": "warehouse-query-transcript",
+      "kind": "transcript",
+      "value": [
+        {
+          "text": "Where is ITEM-011?",
+          "t_start": 0.0,
+          "t_end": 2.254
+        }
+      ],
+      "confidence": 1.0,
+      "source_image_id": "audio/warehouse-query.wav",
+      "raw": {
+        "fixture": true,
+        "synthetic_tts": true
+      }
+    }
   ]
 }

@@ -1,0 +1,21 @@
+name: Verify Hold Point
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r backend/requirements.txt
+      - run: make seed test eval
+      - run: docker compose up --build --wait --wait-timeout 120
+      - name: Check deployed UI and API
+        run: |
+          curl --fail --silent http://localhost:8000/ | grep -q 'id="root"'
+          curl --fail --silent http://localhost:8000/api/catalog | python -c "import json,sys; assert len(json.load(sys.stdin)['anchors']) == 6"
+      - if: always()
+        run: docker compose down

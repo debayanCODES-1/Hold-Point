@@ -1,0 +1,11 @@
+.git
+.local
+.env
+.venv
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/dist
+data/*.db*
+output
+eval/report.md

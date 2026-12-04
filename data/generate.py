@@ -241,7 +241,19 @@ def generate(output: Path = DEFAULT_OUTPUT, seed: int = SEED) -> None:
         fields = [Observation.model_validate(row) for row in readings if row["kind"] in OCR_FIELD_KINDS]
         readings.extend(fixture_ocr_text(field).model_dump(mode="json", exclude_none=True) for field in fields)
     write_json(output / "fixtures" / "photos.json", photos)
-    write_json(output / "fixtures" / "audio.json", make_audio(output))
+    audio = make_audio(output)
+    write_json(output / "fixtures" / "audio.json", audio)
+    decisions = {}
+    for clip, tag, spot, role in (
+        ("audio/site-walk-01.wav", "CH-03", "l3-plant", "mechanical lead"),
+        ("audio/site-walk-02.wav", "CH-04", "l3-plant", "owner representative"),
+    ):
+        segment = audio[clip][0]["value"][1]
+        decisions[clip] = [{
+            **segment, "entity_refs": [tag], "spot_id": spot, "speaker_role": role,
+            "supersedes_id": None,
+        }]
+    write_json(output / "fixtures" / "decisions.json", decisions)
 
 
 def main() -> None:

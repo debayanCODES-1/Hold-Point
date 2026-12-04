@@ -1,0 +1,10 @@
+{
+  "recording": "audio/warehouse-query.wav",
+  "segments": [
+    {
+      "text": "Where is ITEM-011?",
+      "t_start": 0.0,
+      "t_end": 2.254
+    }
+  ]
+}

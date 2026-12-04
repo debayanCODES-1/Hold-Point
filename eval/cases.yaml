@@ -1,0 +1,30 @@
+- {name: CH-04 on L3, check: equipment, spot: l3-plant, photo: ch04-clean, result: STOP, reason: LOCATION_MISMATCH}
+- {name: CH-04 on L4, check: equipment, spot: l4-plant, photo: ch04-clean, result: GO, reason: EQUIPMENT_MATCH}
+- {name: CH-03 on L3, check: equipment, spot: l3-plant, photo: ch03-clean, result: GO, reason: EQUIPMENT_MATCH}
+- {name: CH-03 on L4, check: equipment, spot: l4-plant, photo: ch03-clean, result: STOP, reason: LOCATION_MISMATCH}
+- {name: CH-04 in corridor, check: equipment, spot: l3-corridor, photo: ch04-clean, result: STOP, reason: LOCATION_MISMATCH}
+- {name: Rotated legible plate, check: equipment, spot: l4-plant, photo: ch04-rotated, result: GO, reason: EQUIPMENT_MATCH}
+- {name: Rotated plate wrong floor, check: equipment, spot: l3-plant, photo: ch04-rotated, result: STOP, reason: LOCATION_MISMATCH}
+- {name: Defocused plate, check: equipment, spot: l3-plant, photo: ch04-blurred, result: UNVERIFIABLE, reason: IMAGE_BLURRED}
+- {name: Specular reflection, check: equipment, spot: l4-plant, photo: ch04-glare, result: UNVERIFIABLE, reason: IMAGE_GLARE}
+- {name: Oblique view, check: equipment, spot: l4-plant, photo: eval-oblique, result: UNVERIFIABLE, reason: IMAGE_QUALITY_UNKNOWN}
+- {name: Low OCR confidence, check: equipment, spot: l4-plant, photo: eval-low-ocr, result: UNVERIFIABLE, reason: LOW_OCR_CONFIDENCE}
+- {name: Missing anchor, check: equipment, photo: ch04-clean, result: UNVERIFIABLE, reason: NO_ANCHOR}
+- {name: Bad checksum, check: equipment, spot: corrupt, photo: ch03-clean, result: UNVERIFIABLE, reason: NO_ANCHOR}
+- {name: Near-identical chillers, check: equipment, spot: l4-plant, photo: chiller-model-only, result: UNVERIFIABLE, reason: AMBIGUOUS_MATCH}
+- {name: Unlisted chiller, check: equipment, spot: l4-plant, photo: unlisted-chiller, result: UNVERIFIABLE, reason: NO_MATCHING_RECORD}
+- {name: First chiller receipt, check: delivery, spot: gate-a, delivery: del-001, line: 1, result: GO, reason: DELIVERY_MATCH}
+- {name: Second chiller receipt, check: delivery, spot: gate-a, delivery: del-001, line: 2, result: GO, reason: DELIVERY_MATCH}
+- {name: Air handler receipt, check: delivery, spot: gate-a, delivery: del-002, line: 1, result: GO, reason: DELIVERY_MATCH}
+- {name: Two fire dampers short, check: delivery, spot: gate-a, delivery: del-003, line: 1, result: STOP, reason: QUANTITY_SHORT}
+- {name: Correct actuator count, check: delivery, spot: gate-a, delivery: del-003, line: 2, result: GO, reason: DELIVERY_MATCH}
+- {name: Conduit receipt, check: delivery, spot: gate-a, delivery: del-004, line: 1, result: GO, reason: DELIVERY_MATCH}
+- {name: Incorrect pump model, check: delivery, spot: gate-a, delivery: del-005, line: 1, result: STOP, reason: MODEL_MISMATCH}
+- {name: Correct pump line, check: delivery, spot: gate-a, delivery: del-005, line: 2, result: GO, reason: DELIVERY_MATCH}
+- {name: Steel pipe bundle, check: delivery, spot: gate-a, delivery: del-006, line: 1, result: GO, reason: DELIVERY_MATCH}
+- {name: Chiller storage, check: whereabouts, item: ITEM-001, result: GO, reason: ITEM_LOCATED}
+- {name: Fire damper storage, check: whereabouts, item: ITEM-011, result: GO, reason: ITEM_LOCATED}
+- {name: Missing pump scan, check: whereabouts, item: ITEM-021, result: UNVERIFIABLE, reason: NO_PUTAWAY_RECORD}
+- {name: Missing hanger scan, check: whereabouts, item: ITEM-039, result: UNVERIFIABLE, reason: NO_PUTAWAY_RECORD}
+- {name: Swap to L3 pending revision, scenario: after-decision, check: equipment, spot: l3-plant, photo: ch04-clean, result: UNVERIFIABLE, reason: DECISION_OVERRIDES_RECORD}
+- {name: Unrelated CH-03 after swap, scenario: after-decision, check: equipment, spot: l3-plant, photo: ch03-clean, result: GO, reason: EQUIPMENT_MATCH}
